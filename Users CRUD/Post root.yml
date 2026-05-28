@@ -1,0 +1,36 @@
+info:
+  name: Post root
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000?param1=test&param2=123
+  headers:
+    - name: Authorization
+      value: "123"
+  params:
+    - name: param1
+      value: test
+      type: query
+    - name: param2
+      value: "123"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "bodyparam1": "Ejemplo",
+        "bodyparam2": 123,
+        "bodyparam3": {
+          "bodyparam1": "Ejemplo",
+          "bodyparam2": 123
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

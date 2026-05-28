@@ -1,0 +1,9 @@
+<methodCall>
+  <methodName>wp.newPost</methodName>
+  <params>
+    <param><value>tu_usuario</value></param>
+    <param><value>tu_contraseña</value></param>
+    <param><value>Título del artículo</value></param>
+  </params>
+</methodCall>
+

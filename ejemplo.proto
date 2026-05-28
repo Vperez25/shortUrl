@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+service Saludo {
+  rpc Saludar (SolicitudNombre) returns (RespuestaMensaje);
+}
+
+message SolicitudNombre {
+  string nombre = 1;
+}
+
+message RespuestaMensaje {
+  string mensaje = 1;
+}
+
